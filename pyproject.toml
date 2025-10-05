@@ -1,0 +1,23 @@
+[project]
+name = "blinktest"
+version = "0.1.0"
+description = "A Kafka test client to checkout github.com/Cleafy/Blink"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "kafka-python>=2.2.15",
+]
+
+[tool.ruff]
+line-length = 100
+indent-width = 4
+target-version = "py310"
+
+# Aktiviere automatische Sortierung von Imports
+[tool.ruff.lint]
+select = ["E", "F", "I"]  # I = isort rules
+
+[tool.ruff.lint.isort]
+known-first-party = ["blinktest"]   # dein Projektname
+combine-as-imports = true
+force-sort-within-sections = true
